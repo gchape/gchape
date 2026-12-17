@@ -16,16 +16,16 @@ Distributed Systems · Database Internals · Concurrent Systems · Agentic Comme
 ### 🛠️ Technologies & Tools
 
 <p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://skillicons.dev/icons?i=go,python,java,ts,clojure,react,postgres,redis,docker,nginx,aws&theme=dark&perline=11"
-    >
-    <img
-      src="https://skillicons.dev/icons?i=go,python,java,ts,clojure,react,postgres,redis,docker,nginx,aws&theme=light&perline=11"
-      alt="Go, Python, Java, TypeScript, Clojure, React, PostgreSQL, Redis, Docker, Nginx, AWS"
-    >
-  </picture>
+  <img
+    src="https://skillicons.dev/icons?i=go,python,java,ts,react,postgres,redis,docker,nginx,aws&theme=dark&perline=10"
+    alt="Go, Python, Java, TypeScript, React, PostgreSQL, Redis, Docker, Nginx, AWS"
+  />
+</p>
+
+<p align="center">
+  <a href="https://clojure.org/">
+    <img src="https://img.shields.io/badge/Language-Clojure-%23588135?style=flat-square&logo=clojure&logoColor=white" alt="Clojure" />
+  </a>
 </p>
 
 ---
